@@ -1,21 +1,16 @@
-# Project Name
+# About me 
 
-> One sentence that says what your project does and who it's for.
-
-![Screenshot or demo GIF](docs/screenshot.png)
+> Šis projekts ir par mani, manām interesēm, hobijiem un mācīšanos.
 
 ## About
 
-A short paragraph (3-5 sentences) explaining:
-- What problem the project solves or what it does
-- Why you built it (a class assignment, a personal interest, something you wanted to learn)
-- What you learned while building it
+- Sveiki! Mani sauc Santa. Es mācos 11.A klasē. Es mācos apgūt GitHub un citus programmēšanas rīkus.
 
 ## Features
 
-- Feature one
-- Feature two
-- Feature three
+- Information about me
+- My hobbies and interests
+- My learning goals
 
 ## Built With
 
