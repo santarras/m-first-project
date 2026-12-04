@@ -8,9 +8,9 @@
 
 ## Features
 
-- Information about me
-- My hobbies and interests
-- My learning goals
+- Informācija par mani
+- Mani hobiji un intereses
+- Mani mērķi
 
 ## Built With
 
